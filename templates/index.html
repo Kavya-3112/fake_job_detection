@@ -1,0 +1,44 @@
+<!-- templates/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fake Job Detector</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/4b8b8b8b8b.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="logo-circle">
+      <span class="logo-icon">🔎</span>
+    </div>
+    <h1>Fake Job Posting Detector</h1>
+    <p class="subtitle">AI-powered tool to spot fraudulent job ads</p>
+  </header>
+  <main>
+    <div class="card">
+      <form action="/predict" method="post" autocomplete="off">
+        <label for="title">Job Title</label>
+        <input type="text" id="title" name="title" placeholder="e.g. Data Analyst" required autofocus>
+
+        <label for="description">Job Description</label>
+        <textarea id="description" name="description" rows="4" placeholder="Describe the job..." required></textarea>
+
+        <label for="requirements">Requirements <span class="optional">(optional)</span></label>
+        <textarea id="requirements" name="requirements" rows="2" placeholder="e.g. Python, Excel, etc."></textarea>
+
+        <label for="benefits">Benefits <span class="optional">(optional)</span></label>
+        <textarea id="benefits" name="benefits" rows="2" placeholder="e.g. Health insurance, remote work, etc."></textarea>
+
+        <button type="submit" class="cta-btn">Check Job Posting</button>
+      </form>
+    </div>
+  </main>
+  <footer class="footer">
+    <p>Made with <span style="color:#e25555;">&#10084;</span> | &copy; 2025 Fake Job Detector</p>
+  </footer>
+</body>
+</html>
